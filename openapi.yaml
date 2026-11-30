@@ -71,7 +71,8 @@ paths:
           required: false
           description: >-
             Comma-separated weekend days as names or numbers 0-6 (Sunday=0), or
-            none. Defaults to sat,sun
+            none. Defaults to the country's weekend (fri,sat for SA, IL, EG and
+            other Gulf/MENA countries; fri for IR; sat,sun elsewhere)
           example: fri,sat
         - name: start
           in: query
