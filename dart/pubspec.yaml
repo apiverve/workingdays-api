@@ -1,0 +1,16 @@
+name: apiverve_workingdays
+description: "Working Days is a working days and business days API that counts the working days and non-working days for any country and month. Pass a two-letter country code and month number to get total counts, working date lists, and non-working days marked with holiday names. On paid plans, add a state or region for regional holidays, set a custom weekend, count between any two dates, or add business days to a date."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/workingdays?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/workingdays-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
