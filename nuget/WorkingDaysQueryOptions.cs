@@ -35,7 +35,7 @@ namespace APIVerve.API.WorkingDays
         public string Region { get; set; }
 
         /// <summary>
-        /// Comma-separated weekend days as names or numbers 0-6 (Sunday=0), or none. Defaults to sat,sun
+        /// Comma-separated weekend days as names or numbers 0-6 (Sunday=0), or none. Defaults to the country's weekend (fri,sat for SA, IL, EG and other Gulf/MENA countries; fri for IR; sat,sun elsewhere)
         /// </summary>
         [JsonProperty("weekend")]
         public string Weekend { get; set; }
