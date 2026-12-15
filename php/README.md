@@ -109,71 +109,85 @@ $client = new Client(
         "reasons": [
           "weekend"
         ],
-        "holiday_name": null
+        "holiday_name": null,
+        "holiday_name_en": null
       },
       {
         "date": "2023-10-07",
         "reasons": [
           "weekend"
         ],
-        "holiday_name": null
+        "holiday_name": null,
+        "holiday_name_en": null
       },
       {
         "date": "2023-10-08",
         "reasons": [
           "weekend"
         ],
-        "holiday_name": null
+        "holiday_name": null,
+        "holiday_name_en": null
       },
       {
         "date": "2023-10-09",
         "reasons": [
           "public holiday"
         ],
-        "holiday_name": "Columbus Day"
+        "holiday_name": "Columbus Day",
+        "holiday_name_en": "Columbus Day"
       },
       {
         "date": "2023-10-14",
         "reasons": [
           "weekend"
         ],
-        "holiday_name": null
+        "holiday_name": null,
+        "holiday_name_en": null
       },
       {
         "date": "2023-10-15",
         "reasons": [
           "weekend"
         ],
-        "holiday_name": null
+        "holiday_name": null,
+        "holiday_name_en": null
       },
       {
         "date": "2023-10-21",
         "reasons": [
           "weekend"
         ],
-        "holiday_name": null
+        "holiday_name": null,
+        "holiday_name_en": null
       },
       {
         "date": "2023-10-22",
         "reasons": [
           "weekend"
         ],
-        "holiday_name": null
+        "holiday_name": null,
+        "holiday_name_en": null
       },
       {
         "date": "2023-10-28",
         "reasons": [
           "weekend"
         ],
-        "holiday_name": null
+        "holiday_name": null,
+        "holiday_name_en": null
       },
       {
         "date": "2023-10-29",
         "reasons": [
           "weekend"
         ],
-        "holiday_name": null
+        "holiday_name": null,
+        "holiday_name_en": null
       }
+    ],
+    "weekendDays": [
+      "sunday",
+      "saturday"
     ]
   }
 }
