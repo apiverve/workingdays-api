@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/workingdays?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [country] (required) - The 2-letter country code you want to get the number of working days for [minLength: 2, maxLength: 2]
+/// * [country] (required) - The 2-letter country code you want to get the number of working days for (UK is accepted for GB) [minLength: 2, maxLength: 2]
 /// * [month] - The month you want to get the number of working days for [min: 1, max: 12]
 /// * [year] - The year you want to get the number of working days for; defaults to the current year [min: 2000, max: 2050]
 /// * [region] - Optional state or region code within the country for regional public holidays (e.g. CA for California, BY for Bavaria) [maxLength: 5]

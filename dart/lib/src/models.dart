@@ -60,12 +60,14 @@ class WorkingdaysData {
   num? nonWorkingDaysCount;
   List<String>? workingDays;
   List<WorkingdaysDataNonworkingdaysItem>? nonWorkingDays;
+  List<String>? weekendDays;
 
   WorkingdaysData({
     this.workingDaysCount,
     this.nonWorkingDaysCount,
     this.workingDays,
     this.nonWorkingDays,
+    this.weekendDays,
   });
 
   factory WorkingdaysData.fromJson(Map<String, dynamic> json) => WorkingdaysData(
@@ -73,6 +75,7 @@ class WorkingdaysData {
       nonWorkingDaysCount: json['nonWorkingDaysCount'],
       workingDays: (json['workingDays'] as List?)?.cast<String>(),
       nonWorkingDays: (json['nonWorkingDays'] as List?)?.map((e) => WorkingdaysDataNonworkingdaysItem.fromJson(e)).toList(),
+      weekendDays: (json['weekendDays'] as List?)?.cast<String>(),
     );
 }
 
@@ -80,17 +83,20 @@ class WorkingdaysDataNonworkingdaysItem {
   String? date;
   List<String>? reasons;
   dynamic holidayName;
+  dynamic holidayNameEn;
 
   WorkingdaysDataNonworkingdaysItem({
     this.date,
     this.reasons,
     this.holidayName,
+    this.holidayNameEn,
   });
 
   factory WorkingdaysDataNonworkingdaysItem.fromJson(Map<String, dynamic> json) => WorkingdaysDataNonworkingdaysItem(
       date: json['date'],
       reasons: (json['reasons'] as List?)?.cast<String>(),
       holidayName: json['holiday_name'],
+      holidayNameEn: json['holiday_name_en'],
     );
 }
 
