@@ -11,7 +11,7 @@ namespace APIVerve.API.WorkingDays
     public class WorkingDaysQueryOptions
     {
         /// <summary>
-        /// The 2-letter country code you want to get the number of working days for
+        /// The 2-letter country code you want to get the number of working days for (UK is accepted for GB)
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }

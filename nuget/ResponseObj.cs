@@ -43,6 +43,9 @@ namespace APIVerve.API.WorkingDays
 
         [JsonProperty("nonWorkingDays")]
         public NonWorkingDay[] NonWorkingDays { get; set; }
+
+        [JsonProperty("weekendDays")]
+        public string[] WeekendDays { get; set; }
     }
 
     public partial class NonWorkingDay
@@ -55,6 +58,9 @@ namespace APIVerve.API.WorkingDays
 
         [JsonProperty("holiday_name")]
         public string HolidayName { get; set; }
+
+        [JsonProperty("holiday_name_en")]
+        public string HolidayNameEn { get; set; }
     }
 
     public partial class Premium
