@@ -29,12 +29,14 @@ declare module '@apiverve/workingdays' {
       nonWorkingDaysCount: number | null;
       workingDays:         (Date | null)[];
       nonWorkingDays:      NonWorkingDay[];
+      weekendDays:         (null | string)[];
   }
   
   interface NonWorkingDay {
-      date:        Date | null;
-      reasons:     (Reason | null)[];
-      holidayName: null | string;
+      date:          Date | null;
+      reasons:       (Reason | null)[];
+      holidayName:   null | string;
+      holidayNameEn: null | string;
   }
   
   enum Reason {
